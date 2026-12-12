@@ -1,0 +1,9 @@
+name = "modeltheory"
+version = "0.1.0"
+defaultTargets = ["CherlinZilber", "VaughtCheck"]
+
+[[lean_lib]]
+name = "CherlinZilber"
+
+[[lean_lib]]
+name = "VaughtCheck"
